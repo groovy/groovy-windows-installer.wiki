@@ -49,4 +49,4 @@ The installer supports silent installation with the command line option /S. When
 The option `/D` is mandatory and points to the installation directory. It is important to note that the `/D` option must be the last parameter on the command line and must not contain any quotes, even if the path contains spaces. Only absolute paths are supported. Use an equal sign to separate the option and the path.
 Example: `groovy-1.5.6-installer-2.exe /S /A /N /D=d:\program files\groovy`
 
-Note: as of [01e155b970a013a06c3a56ab06815061b2f6ac6c](https://github.com/groovy/groovy-windows-installer/commit/01e155b970a013a06c3a56ab06815061b2f6ac6c), these options are no longer available.
+Note: as of [01e155b970a013a06c3a56ab06815061b2f6ac6c](https://github.com/groovy/groovy-windows-installer/commit/01e155b970a013a06c3a56ab06815061b2f6ac6c), these options are no longer available.  [Issue 4](https://github.com/groovy/groovy-windows-installer/issues/4) will add silent customization back.
